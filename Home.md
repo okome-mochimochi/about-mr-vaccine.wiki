@@ -32,5 +32,5 @@
 ## 2018/05/11 [厚生科学審議会 第3回麻しん・風しんに関する小委員会](https://www.mhlw.go.jp/stf/shingi/shingi-kousei_486923.html)
 
 * 第3回議事録  [HTML](https://www.mhlw.go.jp/stf/newpage_00806.html)
-* 第3回議事録  [PDF]
+* 第3回議事録  [PDF](https://github.com/okome-mochimochi/about-mr-vaccine/files/2475645/180511_.3.pdf)
 * [第3回各種資料：厚生労働省](https://www.mhlw.go.jp/stf/shingi2/0000205817.html)
