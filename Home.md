@@ -20,3 +20,4 @@
 ## 2018/06/18 [厚生科学審議会 (第四回　麻しん・風しんに関する小委員会)](https://www.mhlw.go.jp/stf/shingi/shingi-kousei_486923.html)
 * 第四回議事録  [HTML](https://www.mhlw.go.jp/stf/newpage_00813.html)
 * 第四回議事録  [PDF](https://github.com/okome-mochimochi/about-mr-vaccine/files/2475490/2018_06_08.4.pdf)
+* 第四回各種資料 [厚生労働省]　(https://www.mhlw.go.jp/stf/shingi2/0000210756.html)
