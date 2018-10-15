@@ -23,7 +23,7 @@
 * 第4回議事録  [PDF](https://github.com/okome-mochimochi/about-mr-vaccine/files/2475490/2018_06_08.4.pdf)
 * [第4回各種資料：厚生労働省](https://www.mhlw.go.jp/stf/shingi2/0000210756.html)
 
-## 2018/06/15[第25回厚生科学審議会感染症部会](https://www.mhlw.go.jp/stf/shingi/shingi-kousei_127717.html)
+## 2018/06/15[第25回 厚生科学審議会 感染症部会](https://www.mhlw.go.jp/stf/shingi/shingi-kousei_127717.html)
 
 * 第25回議事録  [HTML](https://www.mhlw.go.jp/stf/newpage_01057.html)
 * 第25回議事録  [PDF](https://github.com/okome-mochimochi/about-mr-vaccine/files/2475544/180615_.pdf)
@@ -34,3 +34,8 @@
 * 第3回議事録  [HTML](https://www.mhlw.go.jp/stf/newpage_00806.html)
 * 第3回議事録  [PDF](https://github.com/okome-mochimochi/about-mr-vaccine/files/2475645/180511_.3.pdf)
 * [第3回各種資料：厚生労働省](https://www.mhlw.go.jp/stf/shingi2/0000205817.html)
+
+## 2018/02/09 [厚生科学審議会 第2回麻しん・風しんに関する小委員会](https://www.mhlw.go.jp/stf/shingi/shingi-kousei_486923.html)
+* 第2回議事録  [HTML](https://www.mhlw.go.jp/stf/shingi2/0000203118.html)
+* 第2回議事録  [PDF]
+* [第2回各種資料：厚生労働省](https://www.mhlw.go.jp/stf/shingi2/0000195267.html)
