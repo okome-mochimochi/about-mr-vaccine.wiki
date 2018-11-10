@@ -5,6 +5,7 @@
 
 画像は、10人、100人、1000人、10000人をMax値としてプロットしたものです。
 [[https://github.com/okome-mochimochi/about-mr-vaccine/blob/master/patients/rbl_10.png]]
+[[https://github.com/okome-mochimochi/about-mr-vaccine/blob/master/patients/rbl_10.pdf]]
 [[https://github.com/okome-mochimochi/about-mr-vaccine/blob/master/patients/rbl_100.png]]
 [[https://github.com/okome-mochimochi/about-mr-vaccine/blob/master/patients/rbl_1000.png]]
 [[https://github.com/okome-mochimochi/about-mr-vaccine/blob/master/patients/rbl_10000.png]]
