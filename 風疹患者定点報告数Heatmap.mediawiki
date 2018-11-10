@@ -1,14 +1,15 @@
 #風疹患者定点報告数Heatmap
 
-PythonのSeaborを用いて、1983-2007年の風疹患者報告数をHeatmapにしました。
-
-
+PythonのSeabornを用いて、1983-2007年の風疹患者報告数をHeatmapにしました。
+データは全て下記から引用しました。
 * DataSource:厚生労働省発行[https://www.niid.go.jp/niid/ja/idwr.html 感染症発生動向調査年報]
+* [/patients/patient_total_1983_2007.csv CSVデータに変換したもの]
 
 ## グラフの要素
 * 一枚のセル:1週間に報告された風疹患者の数
 * y軸:週（1年52~53週）
 * x軸:年（1983-2007）
+"定点観測施設での患者数の報告数"であって、診察を受けた患者数の全数を報告する形式ではないことに注意が必要です。
 
 ## Heatmapについて
 
@@ -25,13 +26,20 @@ PythonのSeaborを用いて、1983-2007年の風疹患者報告数をHeatmapに�
 画像ではセルの数字を記載すると潰れちゃうので省略してあります。
 数字を見たい方はPDF版をダウンロードしてくださいな。
 
-* 10:[https://github.com/okome-mochimochi/about-mr-vaccine/blob/master/patients/rbl_10.pdf PDF]
-* 100:[https://github.com/okome-mochimochi/about-mr-vaccine/blob/master/patients/rbl_100.pdf PDF]
-* 1000:[https://github.com/okome-mochimochi/about-mr-vaccine/blob/master/patients/rbl_1000.pdf PDF]
-* 10000:[https://github.com/okome-mochimochi/about-mr-vaccine/blob/master/patients/rbl_10000.pdf PDF]
+* 10@week:[https://github.com/okome-mochimochi/about-mr-vaccine/blob/master/patients/rbl_10.pdf PDF]
+* 100@week:[https://github.com/okome-mochimochi/about-mr-vaccine/blob/master/patients/rbl_100.pdf PDF]
+* 1000@week:[https://github.com/okome-mochimochi/about-mr-vaccine/blob/master/patients/rbl_1000.pdf PDF]
+* 10000@week:[https://github.com/okome-mochimochi/about-mr-vaccine/blob/master/patients/rbl_10000.pdf PDF]
 
-[[https://github.com/okome-mochimochi/about-mr-vaccine/blob/master/patients/rbl_10.png]]
-[[https://github.com/okome-mochimochi/about-mr-vaccine/blob/master/patients/rbl_100.png]]
+* 10件@week:[https://github.com/okome-mochimochi/about-mr-vaccine/blob/master/patients/rbl_10.png]
+　最大値10件のHeatmapです。ほぼほぼ真っ赤。2000年台秋口に、10件割る週が散見される程度
 
-[[https://github.com/okome-mochimochi/about-mr-vaccine/blob/master/patients/rbl_1000.png]]
-[[https://github.com/okome-mochimochi/about-mr-vaccine/blob/master/patients/rbl_10000.png]]
+* 100件@week:[[https://github.com/okome-mochimochi/about-mr-vaccine/blob/master/patients/rbl_100.png]]
+　最大値100件のHeatmap。2000年後半までは、基本的に100件@weekが通常モードなのが大変良くわかります。季節性流行パターンが2000-2004年あたりにみられます。
+　あと、2007年の特異さも注目すべきでしょう。季節性の流行パターンが崩れています。
+
+* 1000件@week:[[https://github.com/okome-mochimochi/about-mr-vaccine/blob/master/patients/rbl_1000.png]]
+　最大値1000件のHeatmap。この規模になってようやく80年代の流行期が浮き彫りになります。季節性の流行パターンが見られます。データ引用元に、「年末の患者数が多い年は、翌年流行する」という経験則が記されていますが、パターン上でも同様の傾向が見られます。
+　ちなみに2004年は風しんの流行があった年ですが、非常に色が薄くなっている点に注目してもらえると。1994年に予防接種法が改正され、男女ともに定期接種が行われるようになって10年。ワクチンが集団免疫を維持し感染症の拡大を抑えることを雄弁に示す結果だと思います。
+* 10000件@week:[[https://github.com/okome-mochimochi/about-mr-vaccine/blob/master/patients/rbl_10000.png]]
+　最大値10000件のHeatmap。80年代の流行の苛烈さが見て取れます。ちなみに、これ全数把握のデータでないことに注意が必要です。全てのデータの背後には、3-10倍程度の患者数が存在している可能性があります（単位が人ではなく件である理由）
