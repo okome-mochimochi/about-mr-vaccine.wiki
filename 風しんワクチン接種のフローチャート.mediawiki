@@ -1,6 +1,8 @@
 =風しんワクチン接種のフローチャート=
 ワクチン接種のためのフローチャート　たたき台です。
-クオリティ低くてごめんなさい。
+==Data source==
+[http://www.kankyokansen.org/modules/publication/index.php?content_id=17 日本環境感染学会]
+[http://www.kankyokansen.org/common/fckeditor/editor/filemanager/connectors/php/transfer.php?file=/publication/guideline/uid000001_76616363696E652D67756964656C696E65735F30322E706466 医療関係者のためのワクチンガイドライン　第2版 14P]の図を元に作成
 
 
 [[https://github.com/okome-mochimochi/about-mr-vaccine/blob/master/flowchart/rubella_flow_chart02.png]]
