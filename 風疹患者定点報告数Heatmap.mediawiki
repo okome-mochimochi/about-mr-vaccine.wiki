@@ -4,7 +4,7 @@
 PythonのSeabornを用いて、1983-2007年の風疹患者報告数をHeatmapにしました。
 データは全て下記から引用しました。
 * DataSource:厚生労働省発行[https://www.niid.go.jp/niid/ja/idwr.html 感染症発生動向調査年報]
-** [https://github.com/okome-mochimochi/about-mr-vaccine/blob/master/patients/patient_total_1983_2007.csv 上記資料から抽出したCSV]
+** [https://github.com/okome-mochimochi/about-mr-vaccine/blob/master/patients/patient_weekly_total_1983_2007.csv 上記資料から風しん部分を抽出したCSV]
 
 2007年までの感染症発生動向調査年報の数字は、風しんに関しては　"定点観測施設で観測された患者の報告数"です。下記の患者は含まれていません。
 * 定点観測施設以外で診察を受けた患者
