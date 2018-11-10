@@ -31,7 +31,7 @@ PythonのSeabornを用いて、1983-2007年の風疹患者報告数をHeatmapに
 * 1000@week:[https://github.com/okome-mochimochi/about-mr-vaccine/blob/master/patients/rbl_1000.pdf PDF]
 * 10000@week:[https://github.com/okome-mochimochi/about-mr-vaccine/blob/master/patients/rbl_10000.pdf PDF]
 
-* 10件@week:[https://github.com/okome-mochimochi/about-mr-vaccine/blob/master/patients/rbl_10.png]
+* 10件@week:[[https://github.com/okome-mochimochi/about-mr-vaccine/blob/master/patients/rbl_10.png]]
 　最大値10件のHeatmapです。ほぼほぼ真っ赤。2000年台秋口に、10件割る週が散見される程度
 
 * 100件@week:[[https://github.com/okome-mochimochi/about-mr-vaccine/blob/master/patients/rbl_100.png]]
