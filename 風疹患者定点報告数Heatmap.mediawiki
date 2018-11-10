@@ -1,11 +1,36 @@
-風疹患者定点報告数Heatmap
+#風疹患者定点報告数Heatmap
 
-1983-2007年の風疹患者報告数をHeatmapにしました。
-データソースは全て厚生労働省：感染症発生動向調査年報です。
+PythonのSeaborを用いて、1983-2007年の風疹患者報告数をHeatmapにしました。
 
-画像は、10人、100人、1000人、10000人をMax値としてプロットしたものです。
+
+* DataSource:厚生労働省発行[https://www.niid.go.jp/niid/ja/idwr.html 感染症発生動向調査年報]
+
+## グラフの要素
+* 一枚のセル:1週間に報告された風疹患者の数
+* y軸:週（1年52~53週）
+* x軸:年（1983-2007）
+
+## Heatmapについて
+1983年～2007年は日本の風疹対策が劇的に進んだ期間を含みます。
+エポックメイキングなのは、1994年の予防接種法改正です。
+性別を問わず定期接種の対象となったため、
+
+最大値などは下記の通りです。
+* 最大値:25509件（1987年22週）
+* 最小値:7件（2003年42週）
+* 平均値:1125.4件
+
+そのため、煩雑ですが、10人、100人、1000人、10000人　でそれぞれHeatmapを出力しました。
+画像ではセルの数字を記載すると潰れちゃうので省略してあります。
+数字を見たい方はPDF版をダウンロードしてくださいな。
+
+* 10:[https://github.com/okome-mochimochi/about-mr-vaccine/blob/master/patients/rbl_10.pdf PDF]
+* 100:[https://github.com/okome-mochimochi/about-mr-vaccine/blob/master/patients/rbl_100.pdf PDF]
+* 1000:[https://github.com/okome-mochimochi/about-mr-vaccine/blob/master/patients/rbl_1000.pdf PDF]
+* 10000:[https://github.com/okome-mochimochi/about-mr-vaccine/blob/master/patients/rbl_10000.pdf PDF]
+
 [[https://github.com/okome-mochimochi/about-mr-vaccine/blob/master/patients/rbl_10.png]]
-[[https://github.com/okome-mochimochi/about-mr-vaccine/blob/master/patients/rbl_10.pdf]]
 [[https://github.com/okome-mochimochi/about-mr-vaccine/blob/master/patients/rbl_100.png]]
+
 [[https://github.com/okome-mochimochi/about-mr-vaccine/blob/master/patients/rbl_1000.png]]
 [[https://github.com/okome-mochimochi/about-mr-vaccine/blob/master/patients/rbl_10000.png]]
