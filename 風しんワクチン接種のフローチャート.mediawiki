@@ -1,8 +1,8 @@
 =とりあえず宿題提出します=
 
-[[https://github.com/okome-mochimochi/about-mr-vaccine/blob/master/flowchart/rubella_flow_chart02.png こんな感じです]]
+[[https://github.com/okome-mochimochi/about-mr-vaccine/blob/master/flowchart/rubella_flow_chart02.png]]
 
 ==PDF==
-[[https://github.com/okome-mochimochi/about-mr-vaccine/blob/master/flowchart/rubella_flow_chart02.pdf PDF版:A4ヨコ用]]
+[https://github.com/okome-mochimochi/about-mr-vaccine/blob/master/flowchart/rubella_flow_chart02.pdf PDF版:A4ヨコ用]
 
 モノクロ需要とかはさておいて、タテ版があればいいなぁと思ってるんですがががが。無駄に作業量だけ増えていくっていうね･･･
