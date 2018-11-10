@@ -1,0 +1,10 @@
+風疹患者定点報告数Heatmap
+
+1983-2007年の風疹患者報告数をHeatmapにしました。
+データソースは全て厚生労働省：感染症発生動向調査年報です。
+
+画像は、10人、100人、1000人、10000人をMax値としてプロットしたものです。
+[[https://github.com/okome-mochimochi/about-mr-vaccine/blob/master/patients/rbl_10.png]]
+[[https://github.com/okome-mochimochi/about-mr-vaccine/blob/master/patients/rbl_100.png]]
+[[https://github.com/okome-mochimochi/about-mr-vaccine/blob/master/patients/rbl_1000.png]]
+[[https://github.com/okome-mochimochi/about-mr-vaccine/blob/master/patients/rbl_10000.png]]
