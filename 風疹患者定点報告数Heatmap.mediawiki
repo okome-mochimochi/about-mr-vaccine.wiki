@@ -3,7 +3,7 @@
 PythonのSeabornを用いて、1983-2007年の風疹患者報告数をHeatmapにしました。
 データは全て下記から引用しました。
 * DataSource:厚生労働省発行[https://www.niid.go.jp/niid/ja/idwr.html 感染症発生動向調査年報]
-* [/patients/patient_total_1983_2007.csv CSVデータに変換したもの]
+* [/okome-mochimochi/about-mr-vaccine/patients/patient_total_1983_2007.csv CSVデータに変換したもの]
 
 上記統計は一応年代別の患者数のデータもあるのですが、「成人患者」のカバー率は低い傾向があります。
 この辺りは別ページで詳しく見ていく予定です。とりあえず、1983-2007のデータは「未成年の風しん患者報告数」ベースであると考えていただければ。
