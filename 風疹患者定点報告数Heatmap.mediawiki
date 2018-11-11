@@ -6,6 +6,9 @@ PythonのSeabornを用いて、1983-2007年の風疹患者報告数をHeatmapに
 * DataSource:厚生労働省発行[https://www.niid.go.jp/niid/ja/idwr.html 感染症発生動向調査年報]
 ** [https://github.com/okome-mochimochi/about-mr-vaccine/blob/master/patients/patient_weekly_total_1983_2007.csv 上記資料から風しん部分を抽出したCSV]
 
+上記 DataSource をCSVにまとめたものです。一応CheckSumで確認は取っていますが、無担保無保証です。正規データは上記URLより入手してください。
+
+==背景知識など==
 なお、このHeatmapを見る前提として、[https://www.niid.go.jp/niid/ja/rubella-m-111/2145-rubella-related.html 風疹流行および先天性風疹症候群の発生に関するリスクアセスメント第二版（2013年9月30日）]が参考になります。以下、引用します。
 
 
