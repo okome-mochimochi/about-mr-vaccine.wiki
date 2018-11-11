@@ -1,3 +1,17 @@
+==DataSource 作成環境など==
+PythonのSeabornを用いて、2008-2018年43週までの、風疹患者報告数をHeatmapにしました。 
+もととなる数値データは全て下記から引用しました。
+
+* 2008年-2015年: [https://www.niid.go.jp/niid/ja/survei/2270-idwr/nenpou/7781-kako2016.html 感染症発生動向調査事業年報]
+* 2016年: [https://www.niid.go.jp/niid/ja/allarticles/surveillance/2270-idwr/nenpou/7779-idwr-nenpo2016.html 感染症発生動向調査事業年報 ２０１６年 （平成２８年）　確定報告データ]
+* 2017年-2018年43週：[https://www.niid.go.jp/niid/ja/rubella-m-111/rubella-top/700-idsc/2131-rubella-doko.html IDWR 風疹発生動向調査]
+<blockquote>2008年より、全数報告対象疾患となりました。そのため、風疹のデータは、第3-1表：報告数，週・性別・都道府県・全全数把握対象疾患別に収録されています。</blockquote>
+
+===CSV===
+*[https://github.com/okome-mochimochi/about-mr-vaccine/blob/master/patients/patient_weekly_total_2008_2018_w43.csv CSV]
+<blockquote>
+上記 DataSource をCSVにまとめたものです。一応CheckSumで確認は取っていますが、無担保無保証です。正規データは上記URLより入手してください。
+</blockquote>
 ==Heatmapについて==
 ===凡例===
 * セルの色:1週間に定点で報告された風疹患者の数
@@ -13,7 +27,7 @@
 * 標準偏差:117.13
 * 最小値:0（複数回あり:49回）
 * 最大値:852（2013年21週)
-）
+
 ==Heatmap 最大値と最小値==
 上記の最大値と最小値をカラーバーの両端に設定したHeatmapを出力したものが下のHeatmapです。
 [[https://github.com/okome-mochimochi/about-mr-vaccine/blob/master/patients/heatmap_08_18-43w/rbl_weekly_08_18-43w_maxmin.png]]
