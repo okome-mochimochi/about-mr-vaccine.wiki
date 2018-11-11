@@ -30,32 +30,36 @@ PythonのSeabornを用いて、1983-2007年の風疹患者報告数をHeatmapに
 * 最小値:7件（2003年42週）
 * 平均値:1125.4件
 
-1983年～2007年は日本の風疹対策が劇的に進んだ期間を含むため、劇的に数字が変化しています。
-エポックメイキングなのは、性別を問わず定期接種の対象となった1994年の予防接種法改正しょう。
-文明開化バンザイ
+上記の最大値と最小値をカラーバーの両端に設定したHeatmapを出力したものが下のHeatmapです。
+[[https://github.com/okome-mochimochi/about-mr-vaccine/blob/master/patients/heatmap_83-07/rbl_83-07maxmin.png]]
 
-時期によって数値が物凄く異なる（約3500倍･･･）ので、10人、100人、1000人、10000人　でそれぞれHeatmapを出力しました。
+[https://github.com/okome-mochimochi/about-mr-vaccine/blob/master/patients/heatmap_83-07/rbl_83-07maxmin.pdf PDF]もあるのでじっくり見たい方はどうぞ
+
+1983年～2007年は日本の風疹対策が劇的に進んだ期間を含むため、劇的に数字が変化しています。
+エポックメイキングなのは、性別を問わず定期接種の対象となった1994年の予防接種法改正ですが、上記のHeatmapでは分かりづらいです。
+
+過去の流行経緯など、通時的に数字を見るのに便利なHeatmapですが、時期によって数値が物凄く異なる（約3500倍･･･）ものを扱うのは苦手です。そのため、10人、100人、1000人、10000人　でそれぞれHeatmapを出力しました。
 画像ではセルの数字を記載すると潰れちゃうので省略してあります。
 ===PDF Files===
 セルごとの数字を確認されたい方は下記から、PDFファイルをごらんください。
  PDF中に ?.?e+n　という表記がありますが、+n の数値が桁数です。
  4.8e+03の場合だと、4.8*10^3 →4.8*1000→4800 となります。
-* 10@week:[https://github.com/okome-mochimochi/about-mr-vaccine/blob/master/patients/rbl_10.pdf PDF]
-* 100@week:[https://github.com/okome-mochimochi/about-mr-vaccine/blob/master/patients/rbl_100.pdf PDF]
-* 1000@week:[https://github.com/okome-mochimochi/about-mr-vaccine/blob/master/patients/rbl_1000.pdf PDF]
-* 10000@week:[https://github.com/okome-mochimochi/about-mr-vaccine/blob/master/patients/rbl_10000.pdf PDF]
+* 10@week:[https://github.com/okome-mochimochi/about-mr-vaccine/blob/master/patients/heatmap_83-07/rbl_83-07_10.pdf PDF]
+* 100@week:[https://github.com/okome-mochimochi/about-mr-vaccine/blob/master/patients/heatmap_83-07/rbl_83-07_100.pdf PDF]
+* 1000@week:[https://github.com/okome-mochimochi/about-mr-vaccine/blob/master/patients/heatmap_83-07/rbl_83-07_1000.pdf PDF]
+* 10000@week:[https://github.com/okome-mochimochi/about-mr-vaccine/blob/master/patients/heatmap_83-07/rbl_83-07_10000.pdf PDF]
 
 ==10@week==
-[[https://github.com/okome-mochimochi/about-mr-vaccine/blob/master/patients/rbl_10.png]]
+[[https://github.com/okome-mochimochi/about-mr-vaccine/blob/master/patients/heatmap_83-07/rbl_83-07_10.png]]
 最大値10件のHeatmapです。ほぼ全期間にわたって真っ赤。2000年台秋口に、10件割る週が散見される程度。
 これは、1983-2007年の25年間、風しん患者の報告件数が1週間に10人以下だった週が10週間しかなかった。という意味合いです。
 ちなみに、このヒートマップ全体のセル数は、1303点あります。
 ==100@week==
-[[https://github.com/okome-mochimochi/about-mr-vaccine/blob/master/patients/rbl_100.png]]
+[[https://github.com/okome-mochimochi/about-mr-vaccine/blob/master/patients/heatmap_83-07/rbl_83-07_100.png]]
 最大値100件のHeatmap。2000年後半までは、基本的に100件@weekが通常モードなのが大変良くわかります。季節性流行パターンが2000-2004年あたりにみられます。
 なお、2007年には、季節性の流行パターンが崩れています。因果関係を軽率に判断はできませんが、崩れていることだけは確実です。2018年の流行パターンに近いかなという印象だけはあります。
 ==1000@week==
-[[https://github.com/okome-mochimochi/about-mr-vaccine/blob/master/patients/rbl_1000.png]]
+[[https://github.com/okome-mochimochi/about-mr-vaccine/blob/master/patients/heatmap_83-07/rbl_83-07_1000.png]]
 最大値1000件のHeatmap。この規模になってようやく80年代の流行期が浮き彫りになります。
 
 2月後半から増え始め、5月下旬にピークをつけ、夏休みで収束する、季節性の流行パターンが見られます。データ引用元に、「年末の患者数が多い年は、翌年流行する」という経験則が記されていますが、Heatmap上でも確認できます。
@@ -65,7 +69,7 @@ PythonのSeabornを用いて、1983-2007年の風疹患者報告数をHeatmapに
 1994年に予防接種法が改正され、男女ともに定期接種が行われるようになって10年。ワクチンが集団免疫を維持し感染症の拡大を抑えることを雄弁に示す結果だと思います。
 
 ==10000@week==
-10000件@week:[[https://github.com/okome-mochimochi/about-mr-vaccine/blob/master/patients/rbl_10000.png]]
+[[https://github.com/okome-mochimochi/about-mr-vaccine/blob/master/patients/heatmap_83-07/rbl_83-07_10000.png]]
 最大値10000件のHeatmap。
 
 80年代の流行の苛烈さが見て取れます。ちなみに、繰り返しになりますが、全数把握のデータでないことに注意が必要です。
