@@ -32,6 +32,11 @@ PythonのSeabornを用いて、2008-2018年43週までの、風疹患者報告�
 上記の最大値と最小値をカラーバーの両端に設定したHeatmapを出力したものが下のHeatmapです。
 [[https://github.com/okome-mochimochi/about-mr-vaccine/blob/master/patients/heatmap_08_18-43w/rbl_weekly_08_18-43w_maxmin.png]]
 
+==@250==
+[[https://github.com/okome-mochimochi/about-mr-vaccine/blob/master/patients/heatmap_08_18-43w/rbl_weekly_08_18-43w_250.png]]
+
+18年現在の流行規模を確認するのにちょうどよいラインがMAX250@weekかな
+
 ==10@week==
 [[https://github.com/okome-mochimochi/about-mr-vaccine/blob/master/patients/heatmap_08_18-43w/rbl_weekly_08_18-43w_10.png]]
 
