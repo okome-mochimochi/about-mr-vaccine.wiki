@@ -44,6 +44,7 @@ PythonのSeabornを用いて、1983-2007年の風疹患者報告数をHeatmapに
 セルごとの数字を確認されたい方は下記から、PDFファイルをごらんください。
  PDF中に ?.?e+n　という表記がありますが、+n の数値が桁数です。
  4.8e+03の場合だと、4.8*10^3 →4.8*1000→4800 となります。
+
 * max_min:[https://github.com/okome-mochimochi/about-mr-vaccine/blob/master/patients/heatmap_83-07/rbl_83-07maxmin.pdf PDF]
 * 10@week:[https://github.com/okome-mochimochi/about-mr-vaccine/blob/master/patients/heatmap_83-07/rbl_83-07_10.pdf PDF]
 * 100@week:[https://github.com/okome-mochimochi/about-mr-vaccine/blob/master/patients/heatmap_83-07/rbl_83-07_100.pdf PDF]
