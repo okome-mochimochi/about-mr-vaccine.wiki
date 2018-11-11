@@ -1,0 +1,41 @@
+==Heatmapについて==
+===凡例===
+* セルの色:1週間に定点で報告された風疹患者の数
+** 多いほど赤に近く、少ないほど黄色に近い
+* y軸:（1~52or53）週
+* x軸:（1983-2007）年
+* セルの総数:1303セル
+**25年*52週+3週（53週の年が3回）
+
+最大値などは下記の通りです。
+* セル数:565
+* 平均値:35.44
+* 標準偏差:117.13
+* 最小値:0（複数回あり:49回）
+* 最大値:852（2013年21週)
+）
+==Heatmap 最大値と最小値==
+上記の最大値と最小値をカラーバーの両端に設定したHeatmapを出力したものが下のHeatmapです。
+[[https://github.com/okome-mochimochi/about-mr-vaccine/blob/master/patients/heatmap_08_18-43w/rbl_weekly_08_18-43w_maxmin.png]]
+
+==10@week==
+[[https://github.com/okome-mochimochi/about-mr-vaccine/blob/master/patients/heatmap_08_18-43w/rbl_weekly_08_18-43w_10.png]]
+
+==100@week==
+[[https://github.com/okome-mochimochi/about-mr-vaccine/blob/master/patients/heatmap_08_18-43w/rbl_weekly_08_18-43w_100.png]]
+==1000@week==
+[[https://github.com/okome-mochimochi/about-mr-vaccine/blob/master/patients/heatmap_08_18-43w/rbl_weekly_08_18-43w_1000.png]]
+
+
+
+
+==PDF Files==
+セルごとの数字を確認されたい方は下記から、PDFファイルをごらんください。
+<blockquote>
+ PDF中に ?.?e+n　という表記がありますが、+n の数値が桁数です。
+ 4.8e+03の場合だと、4.8*10^3 →4.8*1000→4800 となります。
+</blockquote>
+* [https://github.com/okome-mochimochi/about-mr-vaccine/blob/master/patients/heatmap_08_18-43w/rbl_weekly_08_18-43w_maxmin.pdf max_min]
+* [https://github.com/okome-mochimochi/about-mr-vaccine/blob/master/patients/heatmap_08_18-43w/rbl_weekly_08_18-43w_10.pdf 10@week]
+* [https://github.com/okome-mochimochi/about-mr-vaccine/blob/master/patients/heatmap_08_18-43w/rbl_weekly_08_18-43w_100.pdf 100@week]
+* [https://github.com/okome-mochimochi/about-mr-vaccine/blob/master/patients/heatmap_08_18-43w/rbl_weekly_08_18-43w_1000.pdf 1000@week]
