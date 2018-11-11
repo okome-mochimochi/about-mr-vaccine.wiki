@@ -33,7 +33,7 @@ PythonのSeabornを用いて、1983-2007年の風疹患者報告数をHeatmapに
 上記の最大値と最小値をカラーバーの両端に設定したHeatmapを出力したものが下のHeatmapです。
 [[https://github.com/okome-mochimochi/about-mr-vaccine/blob/master/patients/heatmap_83-07/rbl_83-07maxmin.png]]
 
-[https://github.com/okome-mochimochi/about-mr-vaccine/blob/master/patients/heatmap_83-07/rbl_83-07maxmin.pdf PDF]もあるのでじっくり見たい方はどうぞ
+
 
 1983年～2007年は日本の風疹対策が劇的に進んだ期間を含むため、劇的に数字が変化しています。
 エポックメイキングなのは、性別を問わず定期接種の対象となった1994年の予防接種法改正ですが、上記のHeatmapでは分かりづらいです。
@@ -44,6 +44,7 @@ PythonのSeabornを用いて、1983-2007年の風疹患者報告数をHeatmapに
 セルごとの数字を確認されたい方は下記から、PDFファイルをごらんください。
  PDF中に ?.?e+n　という表記がありますが、+n の数値が桁数です。
  4.8e+03の場合だと、4.8*10^3 →4.8*1000→4800 となります。
+* max_min:[https://github.com/okome-mochimochi/about-mr-vaccine/blob/master/patients/heatmap_83-07/rbl_83-07maxmin.pdf PDF]
 * 10@week:[https://github.com/okome-mochimochi/about-mr-vaccine/blob/master/patients/heatmap_83-07/rbl_83-07_10.pdf PDF]
 * 100@week:[https://github.com/okome-mochimochi/about-mr-vaccine/blob/master/patients/heatmap_83-07/rbl_83-07_100.pdf PDF]
 * 1000@week:[https://github.com/okome-mochimochi/about-mr-vaccine/blob/master/patients/heatmap_83-07/rbl_83-07_1000.pdf PDF]
