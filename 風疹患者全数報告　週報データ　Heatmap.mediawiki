@@ -34,7 +34,7 @@ PythonのSeabornを用いて、2008-2018年43週までの、風疹患者報告�
 
 [[https://github.com/okome-mochimochi/about-mr-vaccine/blob/master/patients/heatmap_08_18-43w/rbl_weekly_08_18-43w_maxmin.png]]
 
-==@250==
+==250@week==
 18年現在の流行規模にフォーカスを当てる数値設定です。
 週辺りで考えると、2013年以下ではありますが、2012年の水準以上となっています。
 
