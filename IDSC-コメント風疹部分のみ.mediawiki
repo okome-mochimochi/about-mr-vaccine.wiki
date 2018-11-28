@@ -11,10 +11,11 @@ OCR+人力での誤変換チェックをかけてはいますが、無担保無�
 * 文章は、誤変換、チェックミスを除き、原文そのままです。文意が取れないとか、用法がおかしいとか、ここは漢字にしよう。とかのクレームについては、上記URLから執筆者探してどうぞ。
 
 ==ファイル置き場==
-全てプレーンテキストにしてあります。また、確認用にOCR用に切り出したJpegファイルも併せてUPしておきます。文章のチェックなどにお使いくださいませ。
+全てプレーンテキストにしてあります。また、確認用にOCR用に切り出したJpegファイルも併せてUPしておきます。文章のチェック、検証用にお使いくださいませ。
+
 いちいちダウンロードするのが面倒な人は、Githubのアカウント作って、このリポリトジごとクローンしよう！
 * [https://github.com/okome-mochimochi/about-mr-vaccine/tree/master/patients/idsc_comment ファイル置き場(plane text)]
-* 
+* [https://github.com/okome-mochimochi/about-mr-vaccine/tree/master/patients/idsc_comment/source_jpeg ファイル置き場(jpeg)]
 
 ==コメントを展開したもの==
 ファイルの中身を展開しただけ。読むだけでよければ下からどうぞ
