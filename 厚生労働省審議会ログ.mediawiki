@@ -24,7 +24,9 @@
 == 2018/09/27 第26回 厚生科学審議会 感染症部会==
 * [https://www.mhlw.go.jp/stf/shingi/shingi-kousei_127717.html 審議会Website]
 * 第26回議事録  [https://www.mhlw.go.jp/stf/newpage_02400.html HTML]
-* 第26回議事録  [https://github.com/okome-mochimochi/about-mr-vaccine/files/2475490/2018_06_08.4.pdf PDF]
+* 第26回議事録  [https://github.com/okome-mochimochi/about-mr-vaccine/files/2623831/180927_26th_log_infectious.txt Plane Text]
+* 第26回議事録  [https://github.com/okome-mochimochi/about-mr-vaccine/files/2623822/180927_.26.pdf PDF]
+
 * [https://www.mhlw.go.jp/stf/shingi2/0000212336_1_00001.html 第26回各種資料：厚生労働省]
 
 == 2018/06/18 厚生科学審議会 第4回　麻しん・風しんに関する小委員会==
