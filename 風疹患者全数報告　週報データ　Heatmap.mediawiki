@@ -8,7 +8,7 @@ PythonのSeabornを用いて、2008-2018年43週までの、風疹患者報告�
 <blockquote>2008年より、全数報告対象疾患となりました。そのため、今回用いた風疹のデータは、第3-1表：報告数，週・性別・都道府県・全全数把握対象疾患別に収録先が変更されています。</blockquote>
 
 ===CSV===
-*[https://github.com/okome-mochimochi/about-mr-vaccine/blob/master/patients/patient_weekly_total_2008_2018_w43.csv CSV]
+*[https://github.com/okome-mochimochi/about-mr-vaccine/blob/master/patients/patient_weekly_total_2008_2018.csv CSV]
 <blockquote>
 上記 DataSource をCSVにまとめたものです。一応CheckSumで確認は取っていますが、無担保無保証です。正規データは上記URLより入手してください。
 </blockquote>
