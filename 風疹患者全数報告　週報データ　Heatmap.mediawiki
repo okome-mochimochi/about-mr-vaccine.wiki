@@ -1,10 +1,13 @@
+===Update履歴===
+Page History を確認してください。
+* 2018/11/29 46w までのデータを追加
 ==DataSource 作成環境など==
-PythonのSeabornを用いて、2008-2018年43週までの、風疹患者報告数をHeatmapにしました。 
+PythonのSeabornを用いて、2008-2018年46週までの、風疹患者報告数をHeatmapにしました。 
 もととなる数値データは全て下記から引用しました。
 
 * 2008年-2015年: [https://www.niid.go.jp/niid/ja/survei/2270-idwr/nenpou/7781-kako2016.html 感染症発生動向調査事業年報]
 * 2016年: [https://www.niid.go.jp/niid/ja/allarticles/surveillance/2270-idwr/nenpou/7779-idwr-nenpo2016.html 感染症発生動向調査事業年報 ２０１６年 （平成２８年）　確定報告データ]
-* 2017年-2018年43週：[https://www.niid.go.jp/niid/ja/rubella-m-111/rubella-top/700-idsc/2131-rubella-doko.html IDWR 風疹発生動向調査]
+* 2017年-2018年46週：[https://www.niid.go.jp/niid/ja/rubella-m-111/rubella-top/700-idsc/2131-rubella-doko.html IDWR 風疹発生動向調査]
 <blockquote>2008年より、全数報告対象疾患となりました。そのため、今回用いた風疹のデータは、第3-1表：報告数，週・性別・都道府県・全全数把握対象疾患別に収録先が変更されています。</blockquote>
 
 ===CSV===
@@ -16,15 +19,15 @@ PythonのSeabornを用いて、2008-2018年43週までの、風疹患者報告�
 ===凡例===
 * セルの色:1週間に定点で報告された風疹患者の数
 ** 多いほど赤に近く、少ないほど黄色に近い
-* y軸:（1~52or53　18年は43）週
+* y軸:（1~52or53　18年は46）週
 * x軸:（2008-2018）年
-* セルの総数:565セル
-**10年*52週+2週（53週の年が2回）+43週
+* セルの総数:568セル
+**10年*52週+2週（53週の年が2回）+46週
 
 最大値などは下記の通りです。
-* セル数:565
-* 平均値:35.44
-* 標準偏差:117.13
+* セル数:568
+* 平均値:36.13
+* 標準偏差:117.22
 * 最小値:0（複数回あり:49回）
 * 最大値:852（2013年19週,21週)
 
@@ -32,13 +35,13 @@ PythonのSeabornを用いて、2008-2018年43週までの、風疹患者報告�
 上記の最大値（852人）と最小値（0人）をカラーバーの両端に設定したHeatmapを出力したHeatmapです。
 期間中の流行は、2012-2013年と言われていますが、特に2013年の4-6月にピークが来たことがみてとれます。
 
-[[https://github.com/okome-mochimochi/about-mr-vaccine/blob/master/patients/heatmap_08_18-43w/rbl_weekly_08_18-43w_maxmin.png]]
+[[https://github.com/okome-mochimochi/about-mr-vaccine/blob/master/patients/heatmap_08_18/rbl_weekly_08_18_maxmin.jpg]]
 
 ==250@week==
 18年現在の流行規模にフォーカスを当てる数値設定です。
 週辺りで考えると、2013年以下ではありますが、2012年の水準以上となっています。
 
-[[https://github.com/okome-mochimochi/about-mr-vaccine/blob/master/patients/heatmap_08_18-43w/rbl_weekly_08_18-43w_250.png]]
+[[https://github.com/okome-mochimochi/about-mr-vaccine/blob/master/patients/heatmap_08_18/rbl_weekly_08_18_250.jpg]]
 
 ==10@week==
 ここからはスナップショット的なもの。週に10人以上の患者が発生した週が真っ赤になる設定です。
@@ -48,7 +51,7 @@ PythonのSeabornを用いて、2008-2018年43週までの、風疹患者報告�
 文明の勝利万歳。ワクチンは正しかった。
 までは問題ないとは思います。
 
-[[https://github.com/okome-mochimochi/about-mr-vaccine/blob/master/patients/heatmap_08_18-43w/rbl_weekly_08_18-43w_10.png]]
+[[https://github.com/okome-mochimochi/about-mr-vaccine/blob/master/patients/heatmap_08_18/rbl_weekly_08_18_10.jpg]]
 
 ==100@week==
 こちらは、週に100人以上の患者が出た週が真っ赤になります。
@@ -60,13 +63,13 @@ PythonのSeabornを用いて、2008-2018年43週までの、風疹患者報告�
 
 2018年の流行も今までにないパターンです。夏の終わりに立ち上がり、2012年に底打ちした11月も未だに患者数が増えています。このままピークアウトすればよいと思います。2013年に対する2012年パターンでないことを祈っています。
 
-[[https://github.com/okome-mochimochi/about-mr-vaccine/blob/master/patients/heatmap_08_18-43w/rbl_weekly_08_18-43w_100.png]]
+[[https://github.com/okome-mochimochi/about-mr-vaccine/blob/master/patients/heatmap_08_18/rbl_weekly_08_18_100.jpg]]
 ==1000@week==
 100@week で潰れていた（毎週100人以上の患者が発生していた）2013年の流行は季節的なパターン通りに終息します。ピークは19週と21週。その後、26週あたりから明確に下落し、33週に新規患者100人以下に、41週に年初水準の25人程度まで患者数が減っていきます。
 
 単純な比較は不可能であるとは言え、98年の16週以後、1000件以上の新規患者が報告されていません。10000@week のHeatmap が意味をなさないのは良いことです。着実に集団免疫は増強されています。
 
-[[https://github.com/okome-mochimochi/about-mr-vaccine/blob/master/patients/heatmap_08_18-43w/rbl_weekly_08_18-43w_1000.png]]
+[[https://github.com/okome-mochimochi/about-mr-vaccine/blob/master/patients/heatmap_08_18/rbl_weekly_08_18_1000.jpg]]
 
 ==PDF Files==
 セルごとの数字を確認されたい方は下記から、PDFファイルをごらんください。
@@ -74,7 +77,8 @@ PythonのSeabornを用いて、2008-2018年43週までの、風疹患者報告�
  PDF中に ?.?e+n　という表記がありますが、+n の数値が桁数です。
  4.8e+03の場合だと、4.8*10^3 →4.8*1000→4800 となります。
 </blockquote>
-* [https://github.com/okome-mochimochi/about-mr-vaccine/blob/master/patients/heatmap_08_18-43w/rbl_weekly_08_18-43w_maxmin.pdf max_min]
-* [https://github.com/okome-mochimochi/about-mr-vaccine/blob/master/patients/heatmap_08_18-43w/rbl_weekly_08_18-43w_10.pdf 10@week]
-* [https://github.com/okome-mochimochi/about-mr-vaccine/blob/master/patients/heatmap_08_18-43w/rbl_weekly_08_18-43w_100.pdf 100@week]
-* [https://github.com/okome-mochimochi/about-mr-vaccine/blob/master/patients/heatmap_08_18-43w/rbl_weekly_08_18-43w_1000.pdf 1000@week]
+* [https://github.com/okome-mochimochi/about-mr-vaccine/blob/master/patients/heatmap_08_18/rbl_weekly_08_18_maxmin.pdf max_min]
+* [https://github.com/okome-mochimochi/about-mr-vaccine/blob/master/patients/heatmap_08_18/rbl_weekly_08_18_250.pdf 250@week]
+* [https://github.com/okome-mochimochi/about-mr-vaccine/blob/master/patients/heatmap_08_18/rbl_weekly_08_18_10.pdf 10@week]
+* [https://github.com/okome-mochimochi/about-mr-vaccine/blob/master/patients/heatmap_08_18/rbl_weekly_08_18_100.pdf 100@week]
+* [https://github.com/okome-mochimochi/about-mr-vaccine/blob/master/patients/heatmap_08_18/rbl_weekly_08_18_1000.pdf 1000@week]
