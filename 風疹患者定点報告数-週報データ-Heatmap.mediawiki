@@ -33,6 +33,27 @@ PythonのSeabornを用いて、1983-2007年の風疹患者報告数をHeatmapに
 なお、当該期間中にも予防接種政策の変更により、様々な医療介入が行われてきた歴史があります。これらのトピックについては、別途まとめますが、因果関係を明確に呈示するのは、主に筆者の能力不足のため困難です。(これかなーってのはいっぱいあるんですけどね)
 
 ==Heatmapについて==
+
+seaborn でHeatmapを作りました。クソザコナメクジなので、コードがダメダメだとは思いますが、ご容赦ください。
+
+ #impoting libraries
+ import numpy as np 
+ import seaborn as sns
+ import matplotlib.pyplot as plt
+ %matplotlib inline
+ 
+ #サイズ指定、xyのタイル比率の整数倍にするとキレイ
+ size = (23, 10)
+ rbl = sns.load_dataset("rubbela_for_sns")
+ fig, ax = plt.subplots(figsize=size)
+  
+ # ピボットを生成
+ rbl = rbl.pivot("year","week","patients")
+ 
+ # X:week　Y:year Colorbar:patients 
+ sns.heatmap(data=rbl, cmap='YlOrRd', annot=False, vmax=25509,vmin=7,)
+ plt.savefig("test.png")
+
 ===凡例===
 * セルの色:1週間に定点で報告された風疹患者の数
 ** 多いほど赤に近く、少ないほど黄色に近い
